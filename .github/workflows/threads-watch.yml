@@ -1,0 +1,68 @@
+name: Threads 見張り
+
+# GitHub の定時実行は、1日に3回ほどしか動かないことがあり、予定の時刻に投稿が出ない。
+# そこで、この「見張り」が約5時間40分のあいだ、2分おきに「出す投稿があるか」を調べる。
+# あれば「Threads 自動投稿」を呼び出して出してもらう（投稿そのものは、いつもと同じ仕組み）。
+# 終わりぎわに、次の見張りを自分で呼び出して、途切れないようにつなぐ。
+on:
+  schedule:
+    # つなぎが途切れたときの保険（動かないこともある）
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+# 見張りは1つだけ。重なったら、あとの1つが順番待ちになる。
+concurrency:
+  group: threads-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 見張る
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          end=$(( $(date +%s) + 5*3600 + 40*60 ))
+          declare -A tries
+          while [ "$(date +%s)" -lt "$end" ]; do
+            # 最新の投稿予定と記録を取り込む（ほかで更新されるため）
+            if git fetch -q --depth=1 origin "$GITHUB_REF_NAME" && git reset -q --hard FETCH_HEAD; then
+              work="$(python threads_bot/bot.py due 2>/dev/null | tail -n 1 || true)"
+              if [ -n "$work" ] && [ "$work" != "NONE" ]; then
+                n=$(( ${tries[$work]:-0} + 1 ))
+                tries[$work]=$n
+                if [ "$n" -le 3 ]; then
+                  echo "出す投稿があります（$work）。投稿を呼び出します（${n}回目）。"
+                  gh workflow run threads-post.yml -f dry_run=false || echo "::warning::呼び出せませんでした。"
+                  # 投稿が終わって記録が保存されるのを待つ
+                  sleep 150
+                  continue
+                elif [ "$n" -eq 4 ]; then
+                  echo "::warning::$work は3回呼び出しても出ませんでした。ここでは、これ以上呼び出しません（投稿の実行ログを見てください）。"
+                fi
+              fi
+            else
+              echo "::warning::最新の内容を取り込めませんでした。次の回にやり直します。"
+            fi
+            sleep 120
+          done
+
+      - name: 次の見張りを呼び出す
+        # 手で止めた（キャンセルした）ときは、つながない
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run threads-watch.yml || echo "::warning::次の見張りを呼び出せませんでした。"

@@ -580,6 +580,7 @@ def main(argv=None):
     refresh_cmd = sub.add_parser("refresh", help="長期アクセストークンを更新する")
     refresh_cmd.add_argument("--token-file", help="新しいトークンを書き出すファイル（画面には表示しない）")
     sub.add_parser("scopes", help="トークンの権限を調べる（投稿はしない）")
+    sub.add_parser("due", help="いま出すべき投稿があるかを調べる（何も出さない）")
     args = parser.parse_args(argv)
 
     posts = load_json(POSTS_FILE, {"posts": []})["posts"]
@@ -589,6 +590,12 @@ def main(argv=None):
         return 1
     if args.command == "check":
         print(f"posts.json はOKです（{len(posts)}件）。")
+        return 0
+
+    if args.command == "due":
+        # 見張り用。出すものがあれば「種類 id」、なければ NONE と表示するだけ。
+        work = next_work(posts, load_json(STATE_FILE, {"posted": {}}), datetime.now(timezone.utc))
+        print("NONE" if work is None else f"{work[0]} {work[1]['id']}")
         return 0
 
     token = clean_token(os.environ.get("THREADS_ACCESS_TOKEN"))
