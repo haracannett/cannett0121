@@ -142,7 +142,11 @@
       "id": "yuzu-drive-stare",
       "scheduled_at": "2026-12-22T12:00:00+09:00",
       "text": "運転中、うしろからずっと見てきます。\n\n目が合うと、\n舌を出して笑います。\n\n運転中なので、見返せません。",
-      "image": "photos/yuzu-drive-stare.jpg"
+      "image": "photos/yuzu-drive-stare.jpg",
+      "affiliate": {
+        "text": "車に乗せるベッドを探している方に（Nextオンライン）\n犬用のドライブボックスです。商品ページに、大きさは縦42×横44×高さ35cm、耐荷重15kg、リード2本付き、カバーは外して洗えると書かれています。",
+        "url": "https://a.r10.to/hRJpZr"
+      }
     },
     {
       "id": "yuzu-tatami",
@@ -204,7 +208,11 @@
       "id": "yuzu-lime-sofa-pair",
       "scheduled_at": "2027-01-09T12:00:00+09:00",
       "text": "同じからし色の服で、ソファに並んだ2匹。\n\nゆず：座って、見上げる\nライム：伏せて、見上げる\n\n同じ服、同じ場所、同じ方向を見ているのに、\n姿勢だけちがいます。",
-      "image": "photos/yuzu-lime-sofa-pair.jpg"
+      "image": "photos/yuzu-lime-sofa-pair.jpg",
+      "affiliate": {
+        "text": "ソファの上り下りに使うステップを探している方に（Selectshop-one）\n犬用のステップです。商品ページに、2段は幅40×奥行55×高さ30cm、カバーは取り外して洗える、中材は高密度ウレタンフォームと書かれています。",
+        "url": "https://a.r10.to/hFGjhE"
+      }
     },
     {
       "id": "yuzu-lime-car-window",
