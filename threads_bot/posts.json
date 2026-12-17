@@ -149,6 +149,16 @@
       }
     },
     {
+      "id": "yuzu-lime-wreath",
+      "scheduled_at": "2026-12-23T12:00:00+09:00",
+      "text": "箱の前に、飾りを置いてもらって撮りました。\n\n左：ゆず\n右：ライム\n\n飾りより先に、\nこちらを見ています。",
+      "image": "photos/yuzu-lime-wreath.jpg",
+      "affiliate": {
+        "text": "犬用のサンタ服を探している方に（リノウル）\nフリース素材のサンタ服です。商品ページに、帽子はゴム付きで長さを調節できる、サイズはXS〜XLと書かれています。",
+        "url": "https://a.r10.to/hg8T9Z"
+      }
+    },
+    {
       "id": "yuzu-tatami",
       "scheduled_at": "2026-12-24T12:00:00+09:00",
       "text": "畳の真ん中にぽつん。\n\n何かを待っているわけではなく、\nただそこにいます。\n\n私のほうが、そわそわしました。",
@@ -225,6 +235,76 @@
       "scheduled_at": "2027-01-13T12:00:00+09:00",
       "text": "ゆずだけではありません。\nライムも、運転中にずっと見てきます。\n\nこちらは、目が合っても、\nじっとしたままです。\n\n運転中なので、見返せません。",
       "image": "photos/lime-car-stare.jpg"
+    },
+    {
+      "id": "yuzu-lime-box-pair",
+      "scheduled_at": "2027-01-15T12:00:00+09:00",
+      "text": "同じ白い服で、箱の中に2匹。\n\n左：ゆず\n右：ライム\n\n舌を出して笑っているのも、\n2匹とも同じです。",
+      "image": "photos/yuzu-lime-box-pair.jpg",
+      "affiliate": {
+        "text": "白い犬服を探している方に（鎌倉DOG2号店）\n犬用の長袖Tシャツです。商品ページに、ホワイトを含む11色、素材は綿95％・スパンデックス5％、サイズはS〜XL（目安体重2〜8kg）と書かれています。",
+        "url": "https://a.r10.to/hgQNBS"
+      }
+    },
+    {
+      "id": "yuzu-lime-white-rug",
+      "scheduled_at": "2027-01-17T12:00:00+09:00",
+      "text": "白いふわふわの上で、2匹とも伏せ。\n\nゆずは、こちらを見て。\nライムは、ななめを見て。\n\n同じ場所でも、\n見ている先がちがいます。",
+      "image": "photos/yuzu-lime-white-rug.jpg",
+      "affiliate": {
+        "text": "ふわふわのベッドを探している方に（レインボーレモン）\n犬猫用の丸型ペットベッドです。商品ページに、洗える、サイズは外径40cmから100cmまで6種類、色は12色と書かれています。",
+        "url": "https://a.r10.to/hFOoPO"
+      }
+    },
+    {
+      "id": "yuzu-lime-bucket-pair",
+      "scheduled_at": "2027-01-19T12:00:00+09:00",
+      "text": "バケツに2匹で入ると、\nかなり窮屈です。\n\nでも、どちらも\n出る気配がありません。",
+      "image": "photos/yuzu-lime-bucket-pair.jpg",
+      "affiliate": {
+        "text": "黄色い犬服を探している方に（鎌倉DOG2号店）\nフード付きのフリースパーカーです。商品ページに、伸縮性がある、サイズはS〜XL（目安体重2〜8kg）、色はイエローを含む8色と書かれています。",
+        "url": "https://a.r10.to/hgt7is"
+      }
+    },
+    {
+      "id": "yuzu-lime-cowboy-hats",
+      "scheduled_at": "2027-01-21T12:00:00+09:00",
+      "text": "ハットをかぶって、バケツの中。\n\n左：ライム（うすい色のハット）\n右：ゆず（茶色のハット）\n\nゆずは舌が出ています。\nライムは、きりっとしています。",
+      "image": "photos/yuzu-lime-cowboy-hats.jpg",
+      "affiliate": {
+        "text": "犬用のカウボーイハットを探している方に（DISM ＆ Co.）\n商品ページに、超軽量、あご紐付きでサイズを調整できる、フェルト調の素材と書かれています。",
+        "url": "https://a.r10.to/h5ViZs"
+      }
+    },
+    {
+      "id": "yuzu-bee",
+      "scheduled_at": "2027-01-23T12:00:00+09:00",
+      "text": "ミツバチになったゆず。\n\n触角つきです。\n針はありません。\n\nぬいぐるみの横に座ると、\nぬいぐるみ側に見えます。",
+      "image": "photos/yuzu-bee.jpg",
+      "affiliate": {
+        "text": "犬用のミツバチの衣装を探している方に（エメリール）\nフード付きのコスチュームです。商品ページに、ハチと恐竜の2種類があり、サイズはS〜2XLの5サイズと書かれています。",
+        "url": "https://a.r10.to/hYxNqD"
+      }
+    },
+    {
+      "id": "yuzu-smile-closeup",
+      "scheduled_at": "2027-01-25T12:00:00+09:00",
+      "text": "笑っている顔を、正面から。\n\nゆずは、カメラが向くと\nだいたいこの顔になります。",
+      "image": "photos/yuzu-smile-closeup.jpg",
+      "affiliate": {
+        "text": "犬用の歯ブラシを探している方に（CHURACY）\n3本セットです。商品ページに、超極細毛でやわらかめ、犬と猫のどちらにも使えると書かれています。",
+        "url": "https://a.r10.to/hRoOZj"
+      }
+    },
+    {
+      "id": "yuzu-crown-bucket",
+      "scheduled_at": "2027-01-27T12:00:00+09:00",
+      "text": "小さな王冠をのせて、バケツの中。\n\nおとなしく座っています。\n王冠は、落ちませんでした。",
+      "image": "photos/yuzu-crown-bucket.jpg",
+      "affiliate": {
+        "text": "頭につける飾りを探している方に（HAPI＆Co）\n犬用のリボンのヘアクリップです。商品ページに、ヘアゴムで結んだ部分につける、色は14色、日本製のハンドメイドと書かれています。",
+        "url": "https://a.r10.to/h5g7Jp"
+      }
     }
   ]
 }
