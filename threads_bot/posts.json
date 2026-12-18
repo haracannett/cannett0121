@@ -162,7 +162,11 @@
       "id": "yuzu-tatami",
       "scheduled_at": "2026-12-24T12:00:00+09:00",
       "text": "畳の真ん中にぽつん。\n\n何かを待っているわけではなく、\nただそこにいます。\n\n私のほうが、そわそわしました。",
-      "image": "photos/yuzu-tatami.jpg"
+      "image": "photos/yuzu-tatami.jpg",
+      "affiliate": {
+        "text": "犬用の滑り止めソックスを探している方に（EXPAWLORER）\n靴下の両面に、肉球型の滑り止めが付いています。マジックテープは取り外して洗えます。サイズはXXS〜XXLの7種類です（商品ページより）。\nAmazonのアソシエイトとして、適格販売により収入を得ています。",
+        "url": "https://link.amazon/B0hseCEqJ"
+      }
     },
     {
       "id": "yuzu-yellow-scarf",
