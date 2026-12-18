@@ -182,7 +182,11 @@
       "id": "yuzu-oldest-photo",
       "scheduled_at": "2026-12-28T12:00:00+09:00",
       "text": "いちばん古い写真です。\n\nケージの中で、\nぬいぐるみみたいに丸まっていました。\n\n今は、このケージには入りません。",
-      "image": "photos/yuzu-oldest-photo.jpg"
+      "image": "photos/yuzu-oldest-photo.jpg",
+      "affiliate": {
+        "text": "犬用のペットシーツを探している方に（アイリスオーヤマ）\nレギュラーサイズ、400枚入りのケース販売です。商品ページに、重さ約8.2kgと書かれています。\nAmazonのアソシエイトとして、適格販売により収入を得ています。",
+        "url": "https://link.amazon/B0gZpvfKG"
+      }
     },
     {
       "id": "yuzu-sunflower",
